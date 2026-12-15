@@ -1,66 +1,62 @@
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:7928CA&height=200&section=header&text=RAGHAMAI&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Python+%7C+Java+%7C+Web+Development;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects" /><br/><a href="https://github.com/swamyraghamai-beep">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a></div>---
 
-# 👋 Hi, I'm Raghamai!
+👨‍💻 About Me
 
-### 💻 Aspiring Software Developer | Computer Science Student
-
-🚀 Passionate about coding, technology, AI and building real-world applications.
-
----
-
-## 👩‍💻 About Me
+Hello! I'm Raghamai 👋
 
 - 🎓 Computer Science Student.
-- 💻 Interested in Software Development and Artificial Intelligence.
-- 🌱 Currently improving my programming and problem-solving skills.
-- 🚀 Building projects using Python, Java and Web Technologies.
-- 🎯 Aspiring to become a professional Software Developer.
+- 💻 Interested in Software Development.
+- 🤖 Exploring Artificial Intelligence.
+- 🌱 Learning new technologies every day.
+- 🚀 Building real-world projects.
+- 🎯 Working towards becoming a skilled Software Developer.
 
 ---
 
-## 🛠️ Technical Skills
+🛠️ Tech Stack
 
-| Category | Skills |
-|---|---|
-| Programming | Python, Java, C |
-| Web Development | HTML, CSS, JavaScript |
-| Database | MySQL |
-| Tools | Git, GitHub, VS Code |
+<div align="center">Programming Languages
 
----
+<img src="https://skillicons.dev/icons?i=python,java,c" />Web Technologies
 
-## 📂 My Projects
+<img src="https://skillicons.dev/icons?i=html,css,javascript" />Database & Tools
 
-🎬 **Movie Recommendation System**
-- Recommends movies based on user input.
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" /></div>---
 
-🍽️ **Restaurant Management System**
-- Manages menus, orders, tables and billing.
+🚀 My Projects
 
-🐍 **Python DSA**
-- Learning Data Structures and Algorithms.
-
-🤖 **AI Personal Health Copilot**
-- AI-powered medical document understanding.
+Project| Description
+🎬 Movie Recommendation System| Movie recommendations based on user input
+🍽️ Restaurant Management System| Restaurant orders, menu and billing management
+🐍 Python DSA| Data Structures and Algorithms practice
+🤖 AI Health Copilot| Exploring AI-powered medical document understanding
 
 ---
 
-## 🎯 My Goals
+📊 GitHub Statistics
 
-- Build real-world projects.
-- Improve coding skills.
-- Learn Artificial Intelligence.
-- Contribute to open-source projects.
-- Become a successful Software Developer.
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=swamyraghamai-beep&show_icons=true&theme=tokyonight&hide_border=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swamyraghamai-beep&layout=compact&theme=tokyonight&hide_border=true" /><br/><img src="https://streak-stats.demolab.com?user=swamyraghamai-beep&theme=tokyonight&hide_border=true" width="90%"/></div>---
+
+🎯 My Goals
+
+- 📚 Master programming fundamentals.
+- 💡 Improve problem-solving skills.
+- 🤖 Learn AI and Machine Learning.
+- 🌍 Contribute to open-source projects.
+- 🚀 Build innovative applications.
 
 ---
 
-## 🤝 Connect With Me
+🤝 Connect With Me
 
-- GitHub: [My Profile](https://github.com/swamyraghamai-beep)
-- LinkedIn: https://www.linkedin.com/in/swamy-raghamai-688b7643b/?isSelfProfile=true
-- Email: swamyraghamai@gmail.com
----
+<div align="center"><a href="https://github.com/swamyraghamai-beep">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a><!-- Add your LinkedIn and email links here --></div>---
 
-### ⭐ Thanks for visiting my profile!
+<div align="center">💙 Thanks for visiting my profile!
 
-**Keep Learning | Keep Building | Keep Growing 🚀**
+Code • Learn • Build • Repeat
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:7928CA&height=100&section=footer" width="100%"/></div>
