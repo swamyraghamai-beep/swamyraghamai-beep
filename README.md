@@ -1,20 +1,21 @@
 
 <div align="center">
 
+<!-- ROYAL PURPLE HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B2E,50:5426A8,100:B388FF&height=220&section=header&text=RAGHAMAI&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C4A1FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence" />
+<!-- ANIMATED INTRODUCTION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C4A1FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence"/>
 
 <br/>
 
+<!-- SOCIAL LINKS -->
 <a href="https://github.com/swamyraghamai-beep">
 <img src="https://img.shields.io/badge/GitHub-Profile-6C3BAA?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
 <img src="https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-
 <a href="mailto:YOUR_EMAIL@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
@@ -22,6 +23,11 @@
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=swamyraghamai-beep&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<!-- YOUR CUSTOM IMAGE -->
+<img src="YOUR_IMAGE_URL_HERE" width="90%" alt="Raghamai Profile Image"/>
 
 </div>
 
