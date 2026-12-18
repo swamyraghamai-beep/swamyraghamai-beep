@@ -1,77 +1,101 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:160B2E,40:5426A8,100\:B388FF&height=240&section=header&text=RAGHAMAI&fontSize=65&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=65](https://capsule-render.vercel.app/api?type=venom\&color=0:160B2E,40:5426A8,100\:B388FF\&height=240\&section=header\&text=RAGHAMAI\&fontSize=65\&fontColor=ffffff\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST\&descSize=15\&descAlignY=65)" width="100%"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=C4A1FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=19\&duration=3000\&pause=1000\&color=C4A1FF\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B2E,50:5426A8,100:B388FF&height=220&section=header&text=RAGHAMAI&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=20" width="100%"/>
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C4A1FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence" />
 
-\<a href="[https://github.com/swamyraghamai-beep](https://github.com/swamyraghamai-beep)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-6C3BAA?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-6C3BAA?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/)"> \<img src="[https://img.shields.io/badge/Instagram-Profile-C13584?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Profile-C13584?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a> \<a href="mailto\:YOUR_EMAIL\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-8B5CF6?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<br/>
 
-\</div>
+<a href="https://github.com/swamyraghamai-beep">
+<img src="https://img.shields.io/badge/GitHub-Profile-6C3BAA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
+<img src="https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=swamyraghamai-beep&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS"/>
+
+</div>
 
 ---
 
-## ✨ ABOUT ME
+## 👩‍💻 ABOUT ME
 
-Hello! I'm **Raghamai**, a Computer Science student with a strong interest in software development and emerging technologies.
+Hello! I'm **Raghamai**, a Computer Science student passionate about programming, software development, and emerging technologies.
 
-I enjoy learning programming, developing applications, and turning ideas into practical solutions.
+I enjoy building applications, exploring new technologies, and transforming ideas into practical solutions.
 
 - 🎓 Computer Science Student
 - 💻 Aspiring Software Developer
-- 🌐 Interested in Full-Stack Web Development
-- 🤖 Exploring Artificial Intelligence
-- 🧠 Improving problem-solving and programming skills
-- 🚀 Building projects and learning through practical experience
+- 🌐 Interested in Web Development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🧠 Improving problem-solving and analytical skills
+- 🚀 Building projects and gaining practical experience
 
 ---
 
-## 💜 TECHNICAL EXPERTISE
+## 💜 TECHNICAL SKILLS
+
+<div align="center">
 
 ### Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,java,c&theme=dark](https://skillicons.dev/icons?i=python,java,c\&theme=dark)"/> \</p>
+<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark"/>
 
 ### Web Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,javascript&theme=dark](https://skillicons.dev/icons?i=html,css,javascript\&theme=dark)"/> \</p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript&theme=dark"/>
 
 ### Database & Tools
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode\&theme=dark)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark"/>
+
+</div>
 
 ---
 
-## 🚀 PROJECT PORTFOLIO
+## 🚀 FEATURED PROJECTS
 
-\<table> \<tr> \<td width="50%">
+<table>
+<tr>
+<td width="50%">
 
 ### 🎬 Movie Recommendation System
 
-A web-based application that suggests movies based on user input.
+A web application that recommends movies based on user input.
 
 **Technologies:** Python, HTML, CSS, JavaScript
 
-\</td> \<td width="50%">
+</td>
+<td width="50%">
 
 ### 🍽️ Restaurant Management System
 
-A database-driven application for restaurant operations, orders, tables, and billing.
+A database-driven application for managing restaurant menus, orders, tables, and billing.
 
 **Technologies:** Java, MySQL
 
-\</td> \</tr> \<tr> \<td width="50%">
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 🤖 AI Health Copilot
 
-An AI-based project exploring medical document understanding and information extraction.
+An AI-based application exploring medical document understanding and information extraction.
 
 **Technologies:** Python, AI
 
-\</td> \<td width="50%">
+</td>
+<td width="50%">
 
 ### 🐍 Python DSA
 
@@ -79,65 +103,80 @@ Implementation and practice of data structures and algorithms.
 
 **Technologies:** Python
 
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📈 GITHUB PERFORMANCE
+## 📊 GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=swamyraghamai-beep&show_icons=true&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api?username=swamyraghamai-beep\&show_icons=true\&theme=midnight-purple\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=swamyraghamai-beep&show_icons=true&theme=midnight-purple&hide_border=true"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=swamyraghamai-beep&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=swamyraghamai-beep\&layout=compact\&theme=midnight-purple\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swamyraghamai-beep&layout=compact&theme=midnight-purple&hide_border=true"/>
 
-\<br/>
+<br/><br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=swamyraghamai-beep&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=swamyraghamai-beep\&theme=midnight-purple\&hide_border=true)"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=swamyraghamai-beep&theme=midnight-purple&hide_border=true"/>
 
-\</div>
+</div>
 
 ---
 
-## 🎯 FUTURE GOALS
+## 🐍 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=swamyraghamai-beep&bg_color=160B2E&color=C4A1FF&line=9B72CF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🎯 CAREER GOALS
 
 - Master programming fundamentals.
-- Become proficient in software development.
-- Develop innovative web applications.
+- Improve data structures and algorithms.
+- Develop professional web applications.
 - Explore AI and Machine Learning.
-- Strengthen DSA and problem-solving skills.
 - Contribute to open-source projects.
-- Build a strong professional portfolio.
+- Build innovative real-world applications.
+- Grow as a professional software developer.
 
 ---
 
-## 🌐 LET'S CONNECT
+## 🌐 CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/swamyraghamai-beep](https://github.com/swamyraghamai-beep)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-6C3BAA?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-6C3BAA?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/swamyraghamai-beep">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/](https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a>
+<a href="https://www.instagram.com/raghamahi_143/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
-\<a href="mailto\:YOUR_EMAIL\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:swamyraghamai@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-**Open to learning, collaboration, and exciting opportunities!**
+**Open to collaboration, learning, and new opportunities!**
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### 💜 THANK YOU FOR VISITING MY PROFILE
+### 💜 THANK YOU FOR VISITING MY PROFILE!
 
-*Dream • Develop • Innovate • Repeat*
+*Dream Big | Keep Learning | Build Something Amazing*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:160B2E,50:5426A8,100\:B388FF&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:160B2E,50:5426A8,100\:B388FF\&height=130\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160B2E,50:5426A8,100:B388FF&height=120&section=footer" width="100%"/>
 
-\</div>
-
+</div>
