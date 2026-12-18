@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ROYAL PURPLE HEADER -->
@@ -13,10 +12,10 @@
 <a href="https://github.com/swamyraghamai-beep">
 <img src="https://img.shields.io/badge/GitHub-Profile-6C3BAA?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
+<a href="https://www.instagram.com/raghamahi_143/">
 <img src="https://img.shields.io/badge/Instagram-Follow-C13584?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:swamyraghamai@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -27,7 +26,7 @@
 <br/><br/>
 
 <!-- YOUR CUSTOM IMAGE -->
-<img src="YOUR_IMAGE_URL_HERE" width="90%" alt="Raghamai Profile Image"/>
+
 
 </div>
 
@@ -129,17 +128,7 @@ Implementation and practice of data structures and algorithms.
 
 </div>
 
----
 
-## 🐍 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swamyraghamai-beep&bg_color=160B2E&color=C4A1FF&line=9B72CF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
 
 ## 🎯 CAREER GOALS
 
