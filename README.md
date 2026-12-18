@@ -1,11 +1,7 @@
 <div align="center">
   <img src="./purple-wave-banner.gif" width="100%" alt="Purple Animated Banner">
 </div>
-
 <br>
-
-
-
 
 <!-- ANIMATED INTRODUCTION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C4A1FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Software+Developer;Python+%7C+Java+%7C+C;Web+Development+Enthusiast;Exploring+Artificial+Intelligence"/>
